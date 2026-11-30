@@ -600,10 +600,15 @@ select {
   min-width: 0;
 }
 
-.marker-color-grid {
+.marker-color-grid,
+.aimline-color-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
+}
+
+.aimline-color-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .marker-color-grid > .field {
@@ -613,7 +618,15 @@ select {
   gap: 6px;
 }
 
-.marker-color-grid .field span {
+.aimline-color-grid > .field {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-width: 0;
+  gap: 6px;
+}
+
+.marker-color-grid .field span,
+.aimline-color-grid .field span {
   font-size: 11px;
   line-height: 1.25;
   overflow-wrap: anywhere;

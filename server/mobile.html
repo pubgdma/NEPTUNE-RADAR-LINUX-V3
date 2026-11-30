@@ -192,7 +192,7 @@
               </div>
               <label class="field">
                 <span data-i18n="friendly_aimline">Friendly aimline</span>
-                <input id="aimline-length" type="range" min="20" max="220" step="2" value="52"/>
+                <input id="aimline-length" type="range" min="40" max="2000" step="10" value="1020"/>
               </label>
               <label class="field">
                 <span data-i18n="own_aimline">Own aimline</span>
@@ -210,9 +210,19 @@
                 <span data-i18n="aimline_thickness">Aimline thickness</span>
                 <input id="aimline-width" type="range" min="1" max="8" step="0.5" value="1.5"/>
               </label>
-              <div class="field compact-field color-field">
-                <span data-i18n="aimline_color">Aimline color</span>
-                <input id="aimline-color" class="color-compact color-box" type="color" value="#ffffff"/>
+              <div class="aimline-color-grid">
+                <div class="field compact-field color-field">
+                  <span data-i18n="aimline_color">Enemy Aimline Color</span>
+                  <input id="aimline-color" class="color-compact color-box" type="color" value="#ffffff"/>
+                </div>
+                <div class="field compact-field color-field">
+                  <span data-i18n="own_aimline_color">Own Aimline Color</span>
+                  <input id="own-aimline-color" class="color-compact color-box" type="color" value="#ffffff"/>
+                </div>
+                <div class="field compact-field color-field">
+                  <span data-i18n="friendly_aimline_color">Friendly Aimline Color</span>
+                  <input id="friendly-aimline-color" class="color-compact color-box" type="color" value="#ffffff"/>
+                </div>
               </div>
             </section>
             <section class="menu-card">
